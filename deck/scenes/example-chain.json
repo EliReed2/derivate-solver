@@ -1,0 +1,1011 @@
+{
+  "code": "animations/solution.py",
+  "height": 190,
+  "id": "example-chain",
+  "shapes": [
+    [
+      "open",
+      "M.3 -.47C-.4 -.25 -.4 .25 .3 .47"
+    ],
+    [
+      "close",
+      "M-.3 -.47C.4 -.25 .4 .25 -.3 .47"
+    ],
+    [
+      "hook",
+      "M-.45 .08L-.25 0L.02 .47L.5 -.5"
+    ]
+  ],
+  "sizes": [
+    24,
+    17,
+    13
+  ],
+  "source": "Written by crates/export from the core's own frames. Do not edit.",
+  "steps": [
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 248,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 163,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "plain",
+          "w": 24,
+          "x": 182,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 209,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 244,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 279,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 297,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 315,
+          "y": 102
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Find the derivative of (3x + 1)^2."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 248,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "late": true,
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 163,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "late": true,
+          "text": "3",
+          "tone": "op",
+          "w": 24,
+          "x": 182,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "late": true,
+          "text": "x",
+          "tone": "op",
+          "w": 24,
+          "x": 209,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "late": true,
+          "text": "+",
+          "tone": "op",
+          "w": 24,
+          "x": 244,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "late": true,
+          "text": "1",
+          "tone": "op",
+          "w": 24,
+          "x": 279,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "late": true,
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 297,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "2",
+          "tone": "op",
+          "w": 17,
+          "x": 315,
+          "y": 102
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "One function is inside another. The outside is “something squared” and the inside is 3x + 1."
+    },
+    {
+      "enter": {
+        "s10": [
+          206,
+          29
+        ],
+        "s11": [
+          241,
+          118
+        ],
+        "s12": [
+          259,
+          118
+        ],
+        "s13": [
+          182,
+          128
+        ],
+        "s14": [
+          209,
+          128
+        ],
+        "s15": [
+          279,
+          128
+        ],
+        "s16": [
+          279,
+          128
+        ],
+        "s17": [
+          393,
+          118
+        ],
+        "s18": [
+          412,
+          118
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 189,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s10",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 206,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 257,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s9",
+          "kind": "text",
+          "text": "2",
+          "tone": "value",
+          "w": 24,
+          "x": 68,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 89,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "value",
+          "w": 24,
+          "x": 108,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 135,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "value",
+          "w": 24,
+          "x": 170,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "value",
+          "w": 24,
+          "x": 205,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 223,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s11",
+          "kind": "text",
+          "text": "·",
+          "tone": "op",
+          "w": 13,
+          "x": 241,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s12",
+          "kind": "open",
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 259,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "3",
+          "tone": "plain",
+          "w": 24,
+          "x": 278,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 305,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s15",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 340,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 375,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "close",
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 393,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "′",
+          "tone": "op",
+          "w": 24,
+          "x": 412,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Outside first: the derivative of something squared is 2 times that something."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 189,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s10",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 206,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 257,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s9",
+          "kind": "text",
+          "text": "2",
+          "tone": "plain",
+          "w": 24,
+          "x": 142,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 163,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "plain",
+          "w": 24,
+          "x": 182,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 209,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 244,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 279,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 297,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s11",
+          "kind": "text",
+          "text": "·",
+          "tone": "value",
+          "w": 13,
+          "x": 315,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "3",
+          "tone": "value",
+          "w": 24,
+          "x": 339,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s12",
+          "x": 259,
+          "y": 118
+        },
+        {
+          "how": "merge",
+          "id": "s14",
+          "x": 339,
+          "y": 118
+        },
+        {
+          "how": "merge",
+          "id": "s15",
+          "x": 339,
+          "y": 118
+        },
+        {
+          "how": "merge",
+          "id": "s16",
+          "x": 339,
+          "y": 118
+        },
+        {
+          "how": "fade",
+          "id": "s17",
+          "x": 393,
+          "y": 118
+        },
+        {
+          "how": "fade",
+          "id": "s18",
+          "x": 412,
+          "y": 118
+        }
+      ],
+      "move_ms": 1000,
+      "t": "Then the inside: the derivative of 3x + 1 is 3."
+    },
+    {
+      "enter": {
+        "box": [
+          239,
+          118
+        ],
+        "s19": [
+          142,
+          118
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 189,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s10",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 206,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 257,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "6",
+          "tone": "answer",
+          "w": 24,
+          "x": 165,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 186,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "answer",
+          "w": 24,
+          "x": 205,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 232,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 267,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 302,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 320,
+          "y": 118
+        },
+        {
+          "h": 68,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 197,
+          "x": 239,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "merge",
+          "id": "s9",
+          "x": 165,
+          "y": 118
+        },
+        {
+          "how": "merge",
+          "id": "s11",
+          "x": 165,
+          "y": 118
+        },
+        {
+          "how": "merge",
+          "id": "s13",
+          "x": 165,
+          "y": 118
+        }
+      ],
+      "move_ms": 1000,
+      "t": "Multiply them: 2(3x + 1) · 3 = 6(3x + 1)."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 189,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s10",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 206,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 257,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "6",
+          "tone": "answer",
+          "w": 24,
+          "x": 165,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 186,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "answer",
+          "w": 24,
+          "x": 205,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 232,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 267,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 302,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 320,
+          "y": 118
+        },
+        {
+          "h": 68,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 197,
+          "x": 239,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Why multiply? The inside, 3x + 1, changes 3 times as fast as x, so the whole function changes 3 times as fast too."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 189,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s10",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 206,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 257,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "6",
+          "tone": "answer",
+          "w": 24,
+          "x": 165,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 186,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "3",
+          "tone": "answer",
+          "w": 24,
+          "x": 205,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 232,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 267,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 302,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 320,
+          "y": 118
+        },
+        {
+          "h": 68,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 197,
+          "x": 239,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "At x = 1 the answer gives 24, and the curve’s measured slope is about 24. This supports the answer but does not prove it."
+    }
+  ],
+  "summary": "The derivative of (3x + 1)^2, worked out one step at a time.",
+  "title": "(3x + 1)^2",
+  "width": 480
+}

@@ -1,0 +1,734 @@
+[
+  {
+    "name": "an answer keeps its root form",
+    "file": "crates/core/src/simplify.rs",
+    "find": "(Family::AsRoot, as_root)",
+    "replace": "(Family::Tidy, tidy)",
+    "test": "the_answer_table_in_your_exact_form"
+  },
+  {
+    "name": "sin^2 + cos^2 is 1",
+    "file": "crates/core/src/simplify.rs",
+    "find": "(Family::Trig, sin_cos_one)",
+    "replace": "(Family::Tidy, tidy)",
+    "test": "more_answers_worked_out_by_hand"
+  },
+  {
+    "name": "multiplying numbers keeps the value",
+    "file": "crates/core/src/simplify.rs",
+    "find": "let value = nums.iter().try_fold(Fraction::ONE, |p, f| p.times(number(f)?))?;\n            let mut out",
+    "replace": "let value = nums.iter().try_fold(Fraction::ONE, |p, f| p.plus(number(f)?))?;\n            let mut out",
+    "test": "every_step_keeps_the_value"
+  },
+  {
+    "name": "ax + b inside is one step",
+    "file": "crates/core/src/rules.rs",
+    "find": "Node::Sum(v) if nested && is_linear(v) => Rule::Linear,",
+    "replace": "Node::Sum(v) if false && nested && is_linear(v) => Rule::Linear,",
+    "test": "three_x_plus_one_squared_has_your_five_steps"
+  },
+  {
+    "name": "x squared sin x does the first factor first",
+    "file": "crates/core/src/steps.rs",
+    "find": "    tree.all()\n        .into_iter()\n        .find(|e| matches!(e.node, Node::Prime(_)))",
+    "replace": "    tree.all()\n        .into_iter()\n        .rev()\n        .find(|e| matches!(e.node, Node::Prime(_)))",
+    "test": "x_squared_sin_x_does_the_first_factor_first"
+  },
+  {
+    "name": "a quotient multiplies out then cancels",
+    "file": "crates/core/src/simplify.rs",
+    "find": "(Family::LikeTerms, like_terms)",
+    "replace": "(Family::Tidy, tidy)",
+    "test": "a_quotient_multiplies_out_then_cancels"
+  },
+  {
+    "name": "the rule for each structure",
+    "file": "crates/core/src/rules.rs",
+    "find": "Node::Quotient(_, b) if !b.has_x() => Rule::Divided,",
+    "replace": "Node::Quotient(_, b) if !b.has_x() => Rule::Quotient,",
+    "test": "the_rule_for_each_structure"
+  },
+  {
+    "name": "sqrt of x squared is not x",
+    "file": "crates/core/src/simplify.rs",
+    "find": "    if !n2.is_whole() || !m2.is_whole() {\n        return None;\n    }\n",
+    "replace": "",
+    "test": "sqrt_of_x_squared_is_not_x"
+  },
+  {
+    "name": "the check for three x plus one squared is 24 at 1",
+    "file": "crates/core/src/check.rs",
+    "find": "    (1, 1),\n    (2, 1),",
+    "replace": "    (2, 1),\n    (1, 1),",
+    "test": "the_check_for_three_x_plus_one_squared_is_24_at_1"
+  },
+  {
+    "name": "an answer that fails the check is not shown",
+    "file": "crates/core/src/check.rs",
+    "find": "            return Err(Fault::Disagrees);",
+    "replace": "            continue;",
+    "test": "an_answer_that_fails_the_check_is_not_shown"
+  },
+  {
+    "name": "a function with no values is refused",
+    "file": "crates/core/src/check.rs",
+    "find": "first.ok_or(Fault::NoPlace)",
+    "replace": "first.ok_or(Fault::Disagrees)",
+    "test": "a_function_with_no_values_is_refused"
+  },
+  {
+    "name": "no id is used twice and each symbol says where it goes",
+    "file": "crates/core/src/links.rs",
+    "find": "        if self.used.insert(e.id) {\n            e.clone()\n        } else {\n            self.copy(e)\n        }",
+    "replace": "        self.used.insert(e.id);\n        e.clone()",
+    "test": "no_id_is_used_twice_and_each_symbol_says_where_it_goes"
+  },
+  {
+    "name": "both numbers name the one they become",
+    "file": "crates/core/src/links.rs",
+    "find": "        for s in sources {\n            self.gone(s, out.id);\n        }\n        out",
+    "replace": "        out",
+    "test": "the_2_and_the_3_merge_into_the_6",
+    "suite": "derive"
+  },
+  {
+    "name": "x and minus x cancel with each other",
+    "file": "crates/core/src/links.rs",
+    "find": "self.links.leave.insert(*id, Leave::Cancel(ids.clone()));",
+    "replace": "self.links.leave.insert(*id, Leave::Into(*id));",
+    "test": "x_and_minus_x_cancel_with_each_other"
+  },
+  {
+    "name": "an algebra step has its smaller steps",
+    "file": "crates/core/src/steps.rs",
+    "find": "                small: run\n                    .iter()",
+    "replace": "                small: run\n                    .iter()\n                    .take(0)",
+    "test": "every_step_with_algebra_has_smaller_steps",
+    "suite": "derive"
+  },
+  {
+    "name": "the smaller step of a multiplication is about its numbers",
+    "file": "crates/core/src/simplify.rs",
+    "find": "if m.family != Family::Multiply || nums.len() < 2",
+    "replace": "if m.family == Family::Multiply || nums.len() < 2",
+    "test": "the_smaller_step_of_a_multiplication_is_about_its_numbers"
+  },
+  {
+    "name": "no symbols overlap in any frame",
+    "file": "crates/core/src/layout.rs",
+    "find": "let (a, b) = (top.down + s.bar_gap, bottom.up + s.bar_gap);",
+    "replace": "let (a, b) = (top.down / 2, bottom.up + s.bar_gap);",
+    "test": "no_symbols_overlap_in_any_frame"
+  },
+  {
+    "name": "every frame fits its stage",
+    "file": "crates/core/src/layout.rs",
+    "find": "let width = (widest + s.margin * 2).max(s.min_width);",
+    "replace": "let width = s.min_width;",
+    "test": "every_frame_fits_its_stage"
+  },
+  {
+    "name": "an exponent sits above its base",
+    "file": "crates/core/src/layout.rs",
+    "find": "let dy = self.s.raise_in[level] - base.up - up.down;",
+    "replace": "let dy = 0;",
+    "test": "an_exponent_sits_above_its_base"
+  },
+  {
+    "name": "a quotient is stacked around its bar",
+    "file": "crates/core/src/layout.rs",
+    "find": "for p in [top.shifted(x, -a), bottom.shifted(y, b)] {",
+    "replace": "for p in [top.shifted(x, b), bottom.shifted(y, -a)] {",
+    "test": "a_quotient_is_stacked_around_its_bar"
+  },
+  {
+    "name": "a long step breaks before a sign",
+    "file": "crates/core/src/layout.rs",
+    "find": "let fits = rows.last().is_some_and(|r| r.w + gap + p.w <= width);",
+    "replace": "let fits = true;",
+    "test": "a_long_step_breaks_before_a_sign"
+  },
+  {
+    "name": "a step that needs a fourth line is refused",
+    "file": "crates/core/src/layout.rs",
+    "find": "if rows.len() > self.s.most_lines {",
+    "replace": "if false {",
+    "test": "a_step_that_needs_a_fourth_line_is_refused"
+  },
+  {
+    "name": "a symbol keeps its text for life",
+    "file": "crates/core/src/layout.rs",
+    "find": "let same = |o: &Mark| o.key == m.key && o.node == m.node && o.text == m.text;",
+    "replace": "let same = |o: &Mark| o.x == m.x;",
+    "test": "a_symbol_keeps_its_text_for_life"
+  },
+  {
+    "name": "no symbol vanishes without a place",
+    "file": "crates/core/src/layout.rs",
+    "find": "                leave.push(Exit {\n                    id: id.clone(),\n                    x,\n                    y,\n                    how: if to.is_some() { how } else { \"fade\" },\n                });",
+    "replace": "                let _ = (x, y, how);",
+    "test": "no_symbol_vanishes_without_a_place"
+  },
+  {
+    "name": "a number or letter never leaves without a reason",
+    "file": "crates/core/src/layout.rs",
+    "find": "how: if to.is_some() { how } else { \"fade\" },",
+    "replace": "how: if to.is_none() { how } else { \"fade\" },",
+    "test": "a_number_or_letter_never_leaves_without_a_reason"
+  },
+  {
+    "name": "the 2 and the 3 travel to the 6",
+    "file": "crates/core/src/layout.rs",
+    "find": "Some(Leave::Into(t)) => (sheet.centres.get(t).copied(), \"merge\"),",
+    "replace": "Some(Leave::Into(_)) => (None, \"merge\"),",
+    "test": "the_2_and_the_3_merge_into_the_6",
+    "suite": "stage"
+  },
+  {
+    "name": "x and minus x cancel in red",
+    "file": "crates/core/src/layout.rs",
+    "find": "(mean(&points), \"cancel\")",
+    "replace": "(mean(&points), \"merge\")",
+    "test": "x_and_minus_x_cancel_in_red"
+  },
+  {
+    "name": "the stage keeps one size and the answer is boxed",
+    "file": "crates/core/src/layout.rs",
+    "find": "            glyphs.push(boxed(&math, s.box_pad));",
+    "replace": "            let _ = boxed(&math, s.box_pad);",
+    "test": "the_stage_keeps_one_size_and_the_answer_is_boxed"
+  },
+  {
+    "name": "every step has a caption and a why",
+    "file": "crates/core/src/story.rs",
+    "find": "why: fill(own.map_or(\"\", |c| c.why.as_str()), &values),",
+    "replace": "why: String::new(),",
+    "test": "every_step_has_a_caption_and_a_why"
+  },
+  {
+    "name": "a smaller step is told as a line",
+    "file": "crates/core/src/story.rs",
+    "find": "line: s.parts.iter().map(Expr::text).collect::<Vec<_>>().join(\" = \"),",
+    "replace": "line: String::new(),",
+    "test": "every_step_with_algebra_has_smaller_steps",
+    "suite": "stage"
+  },
+  {
+    "name": "the captions of three x plus one squared",
+    "file": "crates/core/src/story.rs",
+    "find": "                _ if follows_outside(steps, i) => {",
+    "replace": "                _ if false && follows_outside(steps, i) => {",
+    "test": "the_captions_of_three_x_plus_one_squared"
+  },
+  {
+    "name": "a known derivative gives the reason for its own function",
+    "file": "crates/core/src/story.rs",
+    "find": "Node::Call(Func::Sin, _) => return \"rule_known_sin\",",
+    "replace": "Node::Call(Func::Sin, _) => return \"rule_known_cos\",",
+    "test": "a_known_derivative_gives_the_reason_for_its_own_function"
+  },
+  {
+    "name": "exported scenes match the core",
+    "file": "crates/core/src/layout.rs",
+    "find": "let middle = s.label_h + (height - s.label_h) / 2;",
+    "replace": "let middle = s.label_h + (height - s.label_h) / 2 + 1;",
+    "test": "exported_scenes_match_the_core"
+  },
+  {
+    "name": "x squared is one piece through the right places",
+    "file": "crates/core/src/curve.rs",
+    "find": "self.tenths(self.y.plus(self.half_y).minus(y), self.half_y, self.height)",
+    "replace": "self.tenths(y.minus(self.y).plus(self.half_y), self.half_y, self.height)",
+    "test": "x_squared_is_one_piece_through_the_right_places"
+  },
+  {
+    "name": "a curve stops at a gap",
+    "file": "crates/core/src/curve.rs",
+    "find": "            if !meet {\n                self.stop();",
+    "replace": "            if !meet {",
+    "test": "one_over_x_has_two_pieces"
+  },
+  {
+    "name": "tan breaks at each quarter turn",
+    "file": "crates/core/src/eval.rs",
+    "find": "return if a == b { hull(&seen) } else { None };",
+    "replace": "return hull(&seen);",
+    "test": "tan_breaks_at_each_quarter_turn"
+  },
+  {
+    "name": "ln is drawn only right of zero",
+    "file": "crates/core/src/num.rs",
+    "find": "        if self.m <= 0 {\n            return None;\n        }\n        // self = y",
+    "replace": "        if self.m == 0 {\n            return None;\n        }\n        // self = y",
+    "test": "ln_is_drawn_only_right_of_zero"
+  },
+  {
+    "name": "ln has no derivative curve left of zero",
+    "file": "crates/core/src/graph.rs",
+    "find": "&trace(&[self.f, d], self.lower, s.samples),",
+    "replace": "&trace(&[d], self.lower, s.samples),",
+    "test": "ln_has_no_derivative_curve_left_of_zero"
+  },
+  {
+    "name": "a steep curve is not broken",
+    "file": "crates/core/src/curve.rs",
+    "find": "if (from.1 - to.1).abs() > FAR && depth < SMOOTH {\n                self.halve(a, b, depth);",
+    "replace": "if (from.1 - to.1).abs() > FAR && depth <= SMOOTH {\n                self.stop();\n                self.put(b);",
+    "test": "a_steep_curve_is_not_broken"
+  },
+  {
+    "name": "a smooth curve whose range is hard to find is not broken",
+    "file": "crates/core/src/curve.rs",
+    "find": "            } else if self.missing(a.x, b.x) {",
+    "replace": "            } else if true {",
+    "test": "a_smooth_curve_whose_range_is_hard_to_find_is_not_broken"
+  },
+  {
+    "name": "a single missing point is an open circle",
+    "file": "crates/core/src/curve.rs",
+    "find": "                self.out.holes.push(from);\n",
+    "replace": "",
+    "test": "a_single_missing_point_is_an_open_circle"
+  },
+  {
+    "name": "a corner has no slope at its point",
+    "file": "crates/core/src/curve.rs",
+    "find": "let meet = (from.1 - to.1).abs() <= 10 && seen(from) && seen(to);",
+    "replace": "let meet = seen(from) && seen(to);",
+    "test": "a_corner_has_no_slope_at_its_point"
+  },
+  {
+    "name": "the tangent slope is the height of the lower point",
+    "file": "crates/core/src/graph.rs",
+    "find": "lower: slope.map(|s| self.marker(&self.lower, x, s)),",
+    "replace": "lower: v.map(|s| self.marker(&self.lower, x, s)),",
+    "test": "the_tangent_slope_is_the_height_of_the_lower_point"
+  },
+  {
+    "name": "the tangent line runs through the point",
+    "file": "crates/core/src/graph.rs",
+    "find": "let down = |to: Num| w.down(y.plus(slope.times(to.minus(x))));",
+    "replace": "let down = |to: Num| w.down(y.plus(slope.times(to)));",
+    "test": "the_tangent_line_runs_through_the_point"
+  },
+  {
+    "name": "sqrt x has no slope at zero",
+    "file": "crates/core/src/graph.rs",
+    "find": "tangent: v.zip(slope)",
+    "replace": "tangent: v.zip(slope.or(Some(Num::ZERO)))",
+    "test": "sqrt_x_has_no_slope_at_zero"
+  },
+  {
+    "name": "a formula with no value is not called a missing slope",
+    "file": "crates/core/src/graph.rs",
+    "find": "_ if smooth_at(self.f, x) => \"point_no_formula\",",
+    "replace": "_ if smooth_at(self.f, x) => \"point_no_slope\",",
+    "test": "a_formula_with_no_value_is_not_called_a_missing_slope"
+  },
+  {
+    "name": "the words give the point its value and its slope",
+    "file": "crates/core/src/graph.rs",
+    "find": "(\"slope\", text(slope))]",
+    "replace": "(\"slope\", text(v))]",
+    "test": "the_words_give_the_point_its_value_and_its_slope"
+  },
+  {
+    "name": "tracing keeps what the point has passed",
+    "file": "crates/core/src/graph.rs",
+    "find": "self.least = self.least.min(self.x);",
+    "replace": "self.least = self.x;",
+    "test": "tracing_keeps_what_the_point_has_passed"
+  },
+  {
+    "name": "a place on the graph becomes an x",
+    "file": "crates/core/src/graph.rs",
+    "find": "let along = along.clamp(0, size);",
+    "replace": "let along = size - along.clamp(0, size);",
+    "test": "a_place_on_the_graph_becomes_an_x"
+  },
+  {
+    "name": "an arrow key moves a tenth and less when zoomed in",
+    "file": "crates/core/src/graph.rs",
+    "find": "let first = sizes.arrow_pixels * sizes.half_x * 2 * PARTS / sizes.width;",
+    "replace": "let first = PARTS;",
+    "test": "an_arrow_key_moves_a_tenth_and_less_when_zoomed_in"
+  },
+  {
+    "name": "zoom keeps the point where it is",
+    "file": "crates/core/src/graph.rs",
+    "find": "Some(to) if by > 0 => to + (now - to) / 2,",
+    "replace": "Some(to) if by > 0 => now + (now - to) * 0,",
+    "test": "zoom_keeps_the_point_where_it_is"
+  },
+  {
+    "name": "a view moves by half of what it shows",
+    "file": "crates/core/src/graph.rs",
+    "find": "            n >> look.zoom\n",
+    "replace": "            n\n",
+    "test": "a_view_moves_by_half_of_what_it_shows"
+  },
+  {
+    "name": "the point starts where the curve has a slope",
+    "file": "crates/core/src/graph.rs",
+    "find": "value(f, x).is_some() && d.is_none_or(|d| value(d, x).is_some())",
+    "replace": "value(f, x).is_some() || d.is_none()",
+    "test": "the_point_starts_where_the_curve_has_a_slope"
+  },
+  {
+    "name": "ticks are round numbers about a finger apart",
+    "file": "crates/core/src/graph.rs",
+    "find": "for m in [1, 2, 5] {",
+    "replace": "for m in [3, 7] {",
+    "test": "ticks_are_round_numbers_about_a_finger_apart"
+  },
+  {
+    "name": "a spike does not flatten the rest and a wave is shown whole",
+    "file": "crates/core/src/graph.rs",
+    "find": "let cut = seen.len() / 6;",
+    "replace": "let cut = seen.len() / 40;",
+    "test": "a_spike_does_not_flatten_the_rest_and_a_wave_is_shown_whole"
+  },
+  {
+    "name": "the page opens with the example drawn and not solved",
+    "file": "crates/core/src/api.rs",
+    "find": "    state.solved = false;\n    state.playing = false;\n    state.at = 0;\n    state.look",
+    "replace": "    state.solved = true;\n    state.playing = false;\n    state.at = 0;\n    state.look",
+    "test": "the_page_opens_with_the_example_drawn_and_not_solved"
+  },
+  {
+    "name": "solve goes to the first step",
+    "file": "crates/core/src/api.rs",
+    "find": "                            state.at = 1;\n",
+    "replace": "",
+    "test": "solve_goes_to_the_first_step"
+  },
+  {
+    "name": "a half typed function keeps the last graph",
+    "file": "crates/core/src/api.rs",
+    "find": "                Err(_) => part = Part::Point,",
+    "replace": "                Err(r) => refused = r,",
+    "test": "a_half_typed_function_keeps_the_last_graph"
+  },
+  {
+    "name": "a new function clears the old solution",
+    "file": "crates/core/src/api.rs",
+    "find": "                    work = show(&mut state, value)?;\n                    part = Part::All;\n                }\n                Err(_)",
+    "replace": "                    work = Work::of(value, &state.strings)?;\n                    state.function = value.into();\n                    part = Part::All;\n                }\n                Err(_)",
+    "test": "a_new_function_clears_the_old_solution"
+  },
+  {
+    "name": "a refused function is marked where the trouble is",
+    "file": "crates/core/src/api.rs",
+    "find": "let from = span.from.min(to);",
+    "replace": "let from = 0;",
+    "test": "a_refused_function_is_marked_where_the_trouble_is"
+  },
+  {
+    "name": "back returns the step before",
+    "file": "crates/core/src/api.rs",
+    "find": "                    state.at -= 1;\n",
+    "replace": "                    state.at = 0;\n",
+    "test": "back_returns_the_step_before"
+  },
+  {
+    "name": "next stops at the last step",
+    "file": "crates/core/src/api.rs",
+    "find": "control(\"step.next\", \"\", s.text(\"next\"), on && at < last),",
+    "replace": "control(\"step.next\", \"\", s.text(\"next\"), on),",
+    "test": "next_stops_at_the_last_step"
+  },
+  {
+    "name": "play stops at the last step",
+    "file": "crates/core/src/api.rs",
+    "find": "            \"play.tick\" => {\n                if state.playing {\n                    forward(&mut state);\n                }\n                state.playing = state.playing && state.at < last;",
+    "replace": "            \"play.tick\" => {\n                if state.playing {\n                    forward(&mut state);\n                }",
+    "test": "play_stops_at_the_last_step"
+  },
+  {
+    "name": "replay makes the same move again",
+    "file": "crates/core/src/api.rs",
+    "find": "let before = if way == Way::Again {",
+    "replace": "let before = if way == Way::Backward {",
+    "test": "replay_makes_the_same_move_again"
+  },
+  {
+    "name": "only the caption is open at the start",
+    "file": "crates/core/src/api.rs",
+    "find": "            why: false,\n",
+    "replace": "            why: true,\n",
+    "test": "only_the_caption_is_open_at_the_start"
+  },
+  {
+    "name": "moving the point sends no curve",
+    "file": "crates/core/src/api.rs",
+    "find": "let graph = matches!(part, Part::View | Part::All);",
+    "replace": "let graph = matches!(part, Part::View | Part::All | Part::Point);",
+    "test": "moving_the_point_sends_no_curve"
+  },
+  {
+    "name": "the check moves the point to its x",
+    "file": "crates/core/src/api.rs",
+    "find": "            follow(&mut state, &work);",
+    "replace": "            let _ = follow;",
+    "test": "the_check_moves_the_point_to_its_x"
+  },
+  {
+    "name": "the view zooms moves and resets",
+    "file": "crates/core/src/api.rs",
+    "find": "                part = Part::View;\n                state.look = Look::default();",
+    "replace": "                part = Part::View;",
+    "test": "the_view_zooms_moves_and_resets"
+  },
+  {
+    "name": "dragging the view moves only the graph it starts on up",
+    "file": "crates/core/src/api.rs",
+    "find": "\"upper\" => panned(state.look, right, up, 0),",
+    "replace": "\"upper\" => panned(state.look, right, up, up),",
+    "test": "dragging_the_view_moves_only_the_graph_it_starts_on_up"
+  },
+  {
+    "name": "odd actions are refused by name",
+    "file": "crates/core/src/api.rs",
+    "find": "other => return Err(format!(\"Unknown action \\\"{other}\\\".\")),",
+    "replace": "_ => {}",
+    "test": "odd_actions_are_refused_by_name"
+  },
+  {
+    "name": "a function too long to show says so and keeps its graph",
+    "file": "crates/core/src/api.rs",
+    "find": "refused = Refused::say(state.strings.message(\"too_long\")),",
+    "replace": "refused = Refused::default(),",
+    "test": "a_function_too_long_to_show_says_so_and_keeps_its_graph"
+  },
+  {
+    "name": "odd input never crashes",
+    "file": "crates/core/src/check.rs",
+    "find": "first.ok_or(Fault::NoPlace)",
+    "replace": "Ok(first.unwrap())",
+    "test": "odd_input_never_crashes"
+  },
+  {
+    "name": "every word the page asks for is in the strings file",
+    "file": "crates/core/src/api.rs",
+    "find": "s.text(\"replay\")",
+    "replace": "s.text(\"re_play\")",
+    "test": "every_word_the_page_asks_for_is_in_the_strings_file"
+  },
+  {
+    "name": "known values match a printed table",
+    "file": "crates/core/src/num.rs",
+    "find": "for n in 1..=20 {",
+    "replace": "for n in 1..=6 {",
+    "test": "known_values_match_a_printed_table"
+  },
+  {
+    "name": "exp and ln undo each other far from one",
+    "file": "crates/core/src/num.rs",
+    "find": "e: sum.e + k as i64,",
+    "replace": "e: sum.e + k as i64 + i64::from(k > 30),",
+    "test": "exp_and_ln_undo_each_other_far_from_one"
+  },
+  {
+    "name": "sine keeps its place after many turns",
+    "file": "crates/core/src/num.rs",
+    "find": "Some(match k.rem_euclid(4) {",
+    "replace": "Some(match k.min(3) {",
+    "test": "sine_keeps_its_place_after_many_turns"
+  },
+  {
+    "name": "what has no value says so",
+    "file": "crates/core/src/num.rs",
+    "find": "        if self.m < 0 {\n            return None;\n        }\n        if self.m == 0 {\n            return Some(self);",
+    "replace": "        if self.m <= 0 {\n            return Some(self);",
+    "test": "what_has_no_value_says_so"
+  },
+  {
+    "name": "decimals are rounded and trimmed",
+    "file": "crates/core/src/num.rs",
+    "find": "let tail = tail.trim_end_matches('0');",
+    "replace": "let tail = tail.as_str();",
+    "test": "decimals_are_rounded_and_trimmed"
+  },
+  {
+    "name": "minus eight over three keeps its sign in front",
+    "file": "crates/core/src/fraction.rs",
+    "find": "i128::try_from(a).ok()? * den.signum()",
+    "replace": "i128::try_from(a).ok()?",
+    "test": "minus_eight_over_three_keeps_its_sign_in_front"
+  },
+  {
+    "name": "six over four is three over two",
+    "file": "crates/core/src/fraction.rs",
+    "find": "num: i64::try_from(num / g).ok()?,\n        den: i64::try_from(den / g).ok()?,",
+    "replace": "num: i64::try_from(num / den.signum() + 0 * g).ok()?,\n        den: i64::try_from(den.abs()).ok()?,",
+    "test": "six_over_four_is_three_over_two"
+  },
+  {
+    "name": "sums products and powers are exact",
+    "file": "crates/core/src/fraction.rs",
+    "find": "            Fraction::ONE.over(out)\n",
+    "replace": "            Some(out)\n",
+    "test": "sums_products_and_powers_are_exact"
+  },
+  {
+    "name": "an overflow is refused",
+    "file": "crates/core/src/fraction.rs",
+    "find": "num: i64::try_from(num / g).ok()?,",
+    "replace": "num: (num / g) as i64,",
+    "test": "an_overflow_is_refused"
+  },
+  {
+    "name": "dividing by zero has no value",
+    "file": "crates/core/src/fraction.rs",
+    "find": "    if den == 0 {\n        return None;\n    }",
+    "replace": "    if den == 0 {\n        return Some(Fraction::ZERO);\n    }",
+    "test": "dividing_by_zero_has_no_value"
+  },
+  {
+    "name": "a tree prints as it was typed",
+    "file": "crates/core/src/parse.rs",
+    "find": "if f.den() > 1 && f.num() == p.num() && p.is_whole() {",
+    "replace": "if f.den() > 1 && f.num() != p.num() && p.is_whole() {",
+    "test": "a_tree_prints_as_it_was_typed"
+  },
+  {
+    "name": "spaces dashes and capitals do not matter",
+    "file": "crates/core/src/parse.rs",
+    "find": "        if !minus {\n            self.take(Kind::Plus);\n        }\n",
+    "replace": "",
+    "test": "spaces_dashes_and_capitals_do_not_matter"
+  },
+  {
+    "name": "minus x squared is negative at two",
+    "file": "crates/core/src/parse.rs",
+    "find": "parts.push(if minus {",
+    "replace": "parts.push(if false && minus {",
+    "test": "minus_x_squared_is_negative_at_two"
+  },
+  {
+    "name": "one over 2x asks for parentheses",
+    "file": "crates/core/src/parse.rs",
+    "find": "if number && self.peek() == Some(Kind::X) && touching(self) {",
+    "replace": "if false && touching(self) {",
+    "test": "one_over_2x_asks_for_parentheses"
+  },
+  {
+    "name": "both readings offered can be typed",
+    "file": "crates/core/src/parse.rs",
+    "find": "format!(\"{top}/({below}{gap}{rest})\")",
+    "replace": "format!(\"{top}/({below}{gap}{rest}\")",
+    "test": "both_readings_offered_can_be_typed"
+  },
+  {
+    "name": "x to the x is not supported yet",
+    "file": "crates/core/src/parse.rs",
+    "find": "if n.has_x() || eval::value(&n, Num::ZERO).is_some() {",
+    "replace": "if false {",
+    "test": "x_to_the_x_is_not_supported_yet"
+  },
+  {
+    "name": "three x plus star two cannot be read",
+    "file": "crates/core/src/parse.rs",
+    "find": "None => Refusal::CannotRead(Hint::NeverClosed, open),",
+    "replace": "None => self.stuck(),",
+    "test": "three_x_plus_star_two_cannot_be_read"
+  },
+  {
+    "name": "what has no value is refused as that",
+    "file": "crates/core/src/parse.rs",
+    "find": "    if broken {",
+    "replace": "    if false && broken {",
+    "test": "what_has_no_value_is_refused_as_that"
+  },
+  {
+    "name": "the limits hold at their edges",
+    "file": "crates/core/src/parse.rs",
+    "find": "if typed.trim().chars().count() > MAX_CHARS {",
+    "replace": "if typed.trim().chars().count() >= MAX_CHARS {",
+    "test": "the_limits_hold_at_their_edges"
+  },
+  {
+    "name": "values go in place of their names",
+    "file": "crates/core/src/settings.rs",
+    "find": "Some((_, v)) => out.push_str(v),",
+    "replace": "Some((k, _)) => out.push_str(k),",
+    "test": "values_go_in_place_of_their_names"
+  },
+  {
+    "name": "an empty title is rejected by name",
+    "file": "crates/core/src/settings.rs",
+    "find": "if text.trim().is_empty() {",
+    "replace": "if false && text.is_empty() {",
+    "test": "an_empty_title_is_rejected_by_name"
+  },
+  {
+    "name": "a missing caption is rejected by name",
+    "file": "crates/core/src/settings.rs",
+    "find": "if !s.captions.contains_key(key) {",
+    "replace": "if false && !s.captions.contains_key(key) {",
+    "test": "a_missing_caption_is_rejected_by_name"
+  },
+  {
+    "name": "every calculus word has an entry",
+    "file": "GLOSSARY.md",
+    "find": "### Cancel\n",
+    "replace": "### Removal\n",
+    "test": "every_calculus_word_in_a_caption_has_an_entry"
+  },
+  {
+    "name": "a top with brackets is multiplied out",
+    "file": "crates/core/src/simplify.rs",
+    "find": "(Family::MultiplyOut, multiply_out)",
+    "replace": "(Family::Tidy, tidy)",
+    "test": "more_answers_worked_out_by_hand"
+  },
+  {
+    "name": "a note's example uses its rule",
+    "file": "data/strings.json",
+    "find": "\"x^2 sin(x)\"\n",
+    "replace": "\"x^2\"\n",
+    "test": "each_example_uses_the_rule_its_note_is_about"
+  },
+  {
+    "name": "each splitting rule has a note",
+    "file": "crates/core/src/notes.rs",
+    "find": "(\"product\", Rule::Product)",
+    "replace": "(\"product\", Rule::Power)",
+    "test": "each_rule_that_splits_the_work_has_a_note"
+  },
+  {
+    "name": "the notes' examples are the ones worked by hand",
+    "file": "data/strings.json",
+    "find": "\"(2x + 5)^3\"",
+    "replace": "\"(2x + 5)^4\"",
+    "test": "the_examples_end_in_answers_worked_out_by_hand"
+  },
+  {
+    "name": "an example leaves out the graph check",
+    "file": "crates/core/src/notes.rs",
+    "find": "Kind::WhyMultiply | Kind::Check |",
+    "replace": "Kind::WhyMultiply |",
+    "test": "an_example_shows_the_work_and_leaves_the_check_out"
+  },
+  {
+    "name": "a note with no reason of its own shows each example's",
+    "file": "crates/core/src/notes.rs",
+    "find": "n.why.is_empty(), strings",
+    "replace": "false, strings",
+    "test": "every_note_gives_a_reason"
+  },
+  {
+    "name": "a missing note is refused",
+    "file": "crates/core/src/settings.rs",
+    "find": "for (rule, _) in NOTES {",
+    "replace": "for (rule, _) in NOTES.into_iter().take(0) {",
+    "test": "a_missing_note_is_refused_by_name"
+  },
+  {
+    "name": "the state leaves the notes out",
+    "file": "crates/core/src/settings.rs",
+    "find": "#[serde(default, skip_serializing)]",
+    "replace": "#[serde(default)]",
+    "test": "the_notes_are_sent_once_and_the_word_list_is_not_sent"
+  }
+]

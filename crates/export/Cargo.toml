@@ -1,0 +1,9 @@
+[package]
+name = "export"
+version = "0.1.0"
+edition = "2021"
+description = "Writes the core's frames for the videos to deck/scenes/. Build time only; never shipped."
+publish = false
+
+[dependencies]
+tool_core = { path = "../core" }

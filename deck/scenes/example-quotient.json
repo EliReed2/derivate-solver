@@ -1,0 +1,1613 @@
+{
+  "code": "animations/solution.py",
+  "height": 216,
+  "id": "example-quotient",
+  "shapes": [
+    [
+      "open",
+      "M.3 -.47C-.4 -.25 -.4 .25 .3 .47"
+    ],
+    [
+      "close",
+      "M-.3 -.47C.4 -.25 .4 .25 -.3 .47"
+    ],
+    [
+      "hook",
+      "M-.45 .08L-.25 0L.02 .47L.5 -.5"
+    ]
+  ],
+  "sizes": [
+    24,
+    17,
+    13
+  ],
+  "source": "Written by crates/export from the core's own frames. Do not edit.",
+  "steps": [
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 205,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 256,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 104,
+          "x": 248,
+          "y": 131
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 248,
+          "y": 104
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 213,
+          "y": 158
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 248,
+          "y": 158
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 283,
+          "y": 158
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Find the derivative of x/(x + 1)."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 205,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 256,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 104,
+          "x": 248,
+          "y": 131
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "x",
+          "tone": "op",
+          "w": 24,
+          "x": 248,
+          "y": 104
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "late": true,
+          "text": "x",
+          "tone": "op",
+          "w": 24,
+          "x": 213,
+          "y": 158
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "late": true,
+          "text": "+",
+          "tone": "op",
+          "w": 24,
+          "x": 248,
+          "y": 158
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "late": true,
+          "text": "1",
+          "tone": "op",
+          "w": 24,
+          "x": 283,
+          "y": 158
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "One function is divided by another: x over x + 1."
+    },
+    {
+      "enter": {
+        "s10": [
+          74,
+          94
+        ],
+        "s11": [
+          93,
+          94
+        ],
+        "s12": [
+          248,
+          158
+        ],
+        "s13": [
+          213,
+          158
+        ],
+        "s14": [
+          283,
+          158
+        ],
+        "s15": [
+          283,
+          158
+        ],
+        "s16": [
+          248,
+          158
+        ],
+        "s17": [
+          251,
+          94
+        ],
+        "s18": [
+          248,
+          104
+        ],
+        "s19": [
+          309,
+          94
+        ],
+        "s20": [
+          327,
+          94
+        ],
+        "s21": [
+          213,
+          158
+        ],
+        "s22": [
+          283,
+          158
+        ],
+        "s23": [
+          283,
+          158
+        ],
+        "s24": [
+          434,
+          94
+        ],
+        "s25": [
+          453,
+          94
+        ],
+        "s26": [
+          248,
+          158
+        ],
+        "s27": [
+          248,
+          158
+        ],
+        "s28": [
+          248,
+          158
+        ],
+        "s8": [
+          214,
+          29
+        ],
+        "s9": [
+          37,
+          94
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 444,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s9",
+          "kind": "open",
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 37,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 56,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s10",
+          "kind": "close",
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 74,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s11",
+          "kind": "text",
+          "text": "′",
+          "tone": "op",
+          "w": 24,
+          "x": 93,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s12",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 114,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 133,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 168,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s15",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 203,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 221,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "text",
+          "text": "−",
+          "tone": "plain",
+          "w": 24,
+          "x": 251,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 286,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "·",
+          "tone": "op",
+          "w": 13,
+          "x": 309,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "open",
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 327,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 346,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s22",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 381,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s23",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 416,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s24",
+          "kind": "close",
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 434,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s25",
+          "kind": "text",
+          "text": "′",
+          "tone": "op",
+          "w": 24,
+          "x": 453,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Use the quotient rule: the top’s derivative times the bottom, minus the top times the bottom’s derivative, over the bottom squared."
+    },
+    {
+      "enter": {
+        "s29": [
+          56,
+          94
+        ],
+        "s30": [
+          168,
+          94
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 414,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s29",
+          "kind": "text",
+          "text": "1",
+          "tone": "value",
+          "w": 24,
+          "x": 58,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s30",
+          "kind": "text",
+          "text": "·",
+          "tone": "plain",
+          "w": 13,
+          "x": 81,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s12",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 99,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 118,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 153,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s15",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 188,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 206,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "text",
+          "text": "−",
+          "tone": "plain",
+          "w": 24,
+          "x": 236,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 271,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "·",
+          "tone": "plain",
+          "w": 13,
+          "x": 294,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 312,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 331,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s22",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 366,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s23",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 401,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s24",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 419,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s25",
+          "kind": "text",
+          "text": "′",
+          "tone": "plain",
+          "w": 24,
+          "x": 438,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s9",
+          "x": 37,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s4",
+          "x": 58,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s10",
+          "x": 74,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s11",
+          "x": 93,
+          "y": 94
+        }
+      ],
+      "move_ms": 1000,
+      "t": "The derivative of x is 1."
+    },
+    {
+      "enter": {
+        "s31": [
+          366,
+          94
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 294,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s29",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 118,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s30",
+          "kind": "text",
+          "text": "·",
+          "tone": "plain",
+          "w": 13,
+          "x": 141,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s12",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 159,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 178,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 213,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s15",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 248,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 266,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "text",
+          "text": "−",
+          "tone": "plain",
+          "w": 24,
+          "x": 296,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 331,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "text",
+          "text": "·",
+          "tone": "value",
+          "w": 13,
+          "x": 354,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s31",
+          "kind": "text",
+          "text": "1",
+          "tone": "value",
+          "w": 24,
+          "x": 378,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s20",
+          "x": 312,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s21",
+          "x": 378,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s22",
+          "x": 378,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s23",
+          "x": 378,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s24",
+          "x": 419,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s25",
+          "x": 438,
+          "y": 94
+        }
+      ],
+      "move_ms": 1000,
+      "t": "The derivative of x + 1 is 1."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "plain",
+          "w": 174,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 178,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 213,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s29",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 248,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "text",
+          "text": "−",
+          "tone": "plain",
+          "w": 24,
+          "x": 283,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 318,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "plain",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s30",
+          "x": 141,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s12",
+          "x": 159,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s15",
+          "x": 248,
+          "y": 94
+        },
+        {
+          "how": "fade",
+          "id": "s16",
+          "x": 266,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s19",
+          "x": 318,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s31",
+          "x": 318,
+          "y": 94
+        }
+      ],
+      "move_ms": 1000,
+      "t": "Multiply out the top."
+    },
+    {
+      "enter": {
+        "box": [
+          248,
+          131
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "answer",
+          "w": 150,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s29",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 248,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "answer",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        },
+        {
+          "h": 142,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 174,
+          "x": 248,
+          "y": 131
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "cancel",
+          "id": "s13",
+          "x": 259,
+          "y": 94
+        },
+        {
+          "how": "merge",
+          "id": "s14",
+          "x": 248,
+          "y": 94
+        },
+        {
+          "how": "cancel",
+          "id": "s17",
+          "x": 259,
+          "y": 94
+        },
+        {
+          "how": "cancel",
+          "id": "s18",
+          "x": 259,
+          "y": 94
+        }
+      ],
+      "move_ms": 1000,
+      "t": "x and −x cancel, which leaves 1."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 197,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s8",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 214,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 265,
+          "y": 29
+        },
+        {
+          "h": 3,
+          "id": "s3",
+          "kind": "bar",
+          "text": "",
+          "tone": "answer",
+          "w": 150,
+          "x": 248,
+          "y": 121
+        },
+        {
+          "h": 44,
+          "id": "s29",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 248,
+          "y": 94
+        },
+        {
+          "h": 44,
+          "id": "s26",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 184,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 203,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 238,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "1",
+          "tone": "answer",
+          "w": 24,
+          "x": 273,
+          "y": 168
+        },
+        {
+          "h": 44,
+          "id": "s27",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 291,
+          "y": 168
+        },
+        {
+          "h": 32,
+          "id": "s28",
+          "kind": "small",
+          "text": "2",
+          "tone": "answer",
+          "w": 17,
+          "x": 309,
+          "y": 142
+        },
+        {
+          "h": 142,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 174,
+          "x": 248,
+          "y": 131
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "At x = 1 the answer gives 1/4, and the curve’s measured slope is about 0.25. This supports the answer but does not prove it."
+    }
+  ],
+  "summary": "The derivative of x/(x + 1), worked out one step at a time.",
+  "title": "x/(x + 1)",
+  "width": 496
+}

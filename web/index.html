@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Reference default. connect-src 'self' keeps fetches on this origin;
+       'wasm-unsafe-eval' lets the page compile its own WebAssembly module;
+       form-action 'none' blocks form posts. A meta policy cannot stop data
+       leaving by navigation, so the browser check still watches requests. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Derivatives, one step at a time</title>
+  <link rel="stylesheet" href="manim/theme.css">
+  <link rel="stylesheet" href="manim/player.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-ready="false">
+  <header>
+    <h1 id="title"></h1>
+    <div class="choice" role="group" aria-labelledby="theme-label">
+      <span id="theme-label"></span>
+      <div id="themes" class="segments"></div>
+    </div>
+  </header>
+  <main>
+    <p id="intro"></p>
+    <form id="form">
+      <label id="input-label" for="function"></label>
+      <div class="entry">
+        <input id="function" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="message input-help">
+        <button id="solve" type="submit" class="solid"></button>
+      </div>
+      <p id="input-help"></p>
+      <div id="message" role="alert"></div>
+      <p id="mark" aria-hidden="true" hidden><span></span><mark></mark><span></span></p>
+    </form>
+    <div id="work">
+      <div id="algebra">
+        <section id="stage-box" tabindex="0">
+          <svg id="stage" role="img" viewBox="0 0 480 190"></svg>
+          <p id="count"></p>
+        </section>
+        <div id="say" aria-live="polite"><p id="caption"></p></div>
+        <div class="bar">
+          <div id="controls" role="group"></div>
+          <div class="choice" role="group" aria-labelledby="speed-label">
+            <span id="speed-label"></span>
+            <div id="speeds" class="segments"></div>
+          </div>
+        </div>
+        <div id="layers"></div>
+      </div>
+      <section id="graph-side" aria-labelledby="graph-heading">
+        <h2 id="graph-heading"></h2>
+        <div id="graph" role="slider" tabindex="0">
+          <p class="name"><svg class="sample" viewBox="0 0 30 4" aria-hidden="true"><path class="curve" d="M0 2H30"/></svg><span id="upper-name"></span></p>
+          <svg id="upper" class="plot"></svg>
+          <div id="lower-box">
+            <p class="name"><svg class="sample" viewBox="0 0 30 4" aria-hidden="true"><path class="curve derived" d="M0 2H30"/></svg><span id="lower-name"></span></p>
+            <svg id="lower" class="plot"></svg>
+          </div>
+        </div>
+        <p id="point-words" aria-live="polite"></p>
+        <div id="view" role="group"></div>
+        <p id="graph-intro"></p>
+      </section>
+    </div>
+    <section id="steps" hidden>
+      <h2 id="steps-heading"></h2>
+      <ol id="rows"></ol>
+    </section>
+    <section>
+      <h2 id="videos-heading"></h2>
+      <p id="videos-intro"></p>
+      <div id="videos"></div>
+    </section>
+    <section>
+      <h2 id="notes-heading"></h2>
+      <p id="notes-intro"></p>
+      <div id="notes"></div>
+    </section>
+  </main>
+  <script type="application/json" id="manim-labels"></script>
+  <noscript><p>This page needs JavaScript and WebAssembly.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
