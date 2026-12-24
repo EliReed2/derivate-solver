@@ -2,11 +2,11 @@
 
 Stage 7, written by the agent. A fresh session starts from `STATE.md` and this file, not from memory.
 
-Commit: (none yet)
+Commit: 144a989
 
 ## What this is
 
-A browser page for calculus students. They type a function of x and step through its derivative, with a reason for each step. Two graphs show what the answer means, three videos show worked examples, and a supplement explains each rule. It lives in this folder and is not published.
+A browser page for calculus students. They type a function of x and step through its derivative, with a reason for each step. Two graphs show what the answer means, three videos show worked examples, and a supplement explains each rule. It is live at https://elireed2.github.io/derivate-solver/, and its source is at https://github.com/EliReed2/derivate-solver.
 
 ## Rules that hold it up
 
@@ -38,11 +38,11 @@ A browser page for calculus students. They type a function of x and step through
 
 ## The journal
 
-`../differential-equation-journal/index.html`, not published. Its newest entry is "Each rule is a box that opens".
+`../differential-equation-journal/index.html`, not published. Its newest entry is "The solver is public on GitHub Pages".
 
 ## Open for the person
 
-- **R1.4:** say when to commit, here and in the journal.
+- **R1.4:** say when to commit in the journal. The project itself is committed (T3).
 - **R1.14:** decide whether the longer answers, such as `(x + 1)(x + 2)^2(2(x + 2) + 3(x + 1))`, read well enough.
 - **R1.23:** drag the point with a finger on a real phone, and scroll the page past the graph.
 - **R1.24:** read the strings at the foot of `SECOND-ORDER.md` and the entries in `GLOSSARY.md`.
@@ -50,7 +50,7 @@ A browser page for calculus students. They type a function of x and step through
 
 ## Catalog entry, pending
 
-Not submitted: the project is private until the person says otherwise. Draft: "Derivatives, one step at a time. Finds the derivative of a typed function, one explained step at a time, with a graph of what the answer means. Built from the Builder template; sister project of Linear equation. Status: first version, not published. Link: none." The person supplies the name to credit.
+Not submitted: the person has not said whether it may be listed. Draft: "Derivatives, one step at a time. Finds the derivative of a typed function, one explained step at a time, with a graph of what the answer means. Built from the Builder template; sister project of Linear equation. Status: live. Link: https://elireed2.github.io/derivate-solver/." The person supplies the name to credit.
 
 ## Mistakes so far
 
@@ -63,10 +63,12 @@ Not submitted: the project is private until the person says otherwise. Draft: "D
 
 2026-12-24, after T1, nothing committed: the same check passed in the same four browsers; 134 tests passed, 0 failed, 0 ignored; 104 of 104 breaks caught.
 
+2026-12-24, commit 144a989: `./scripts/check.sh` passed before publishing, and the browser check passed on the live address in the same four browsers.
+
 ## Cost
 
 From `tools/tokens.py`, 2026-12-23: 68 calls, 3 compactions, peak context 267k tokens, mean 171k, 10.7M tokens re-read.
 
 ## The next action
 
-The person opens the page and tries it.
+The person opens the live page and tries it.

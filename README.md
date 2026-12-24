@@ -1,5 +1,7 @@
 # Derivatives, one step at a time
 
+Try it: https://elireed2.github.io/derivate-solver/
+
 Type a function of x and step through its derivative. Each step moves the symbols to their new places and says what happened. "Why?" gives the reason, and "Show me the smaller steps" gives the algebra. Beside the steps, two graphs show what the answer means: drag a point along the curve, and the tilt of the line that touches it is the height of the point below. Three short videos show the same steps for three worked examples.
 
 It is made for students in higher-level calculus courses, and it explains each term it uses. It runs in the browser, with no account, no server and no tracking.
