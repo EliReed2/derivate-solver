@@ -1,0 +1,405 @@
+{
+  "title": "Derivatives, one step at a time",
+  "intro": "Type a function of x. Its curve appears below. Press Solve to find its derivative one step at a time.",
+  "text": {
+    "input_label": "Function of x",
+    "input_help": "Try x^2 sin(x), sqrt(x) or ln(x^2 + 1). Type x^2 for x to the power 2.",
+    "solve": "Solve",
+    "stage_label": "The solution, step by step",
+    "controls_label": "Move through the steps",
+    "back": "Back",
+    "next": "Next",
+    "replay": "Replay step",
+    "play": "Play all",
+    "pause": "Pause",
+    "count_start": "Start",
+    "count": "Step {n} of {of}",
+    "why_layer": "Why?",
+    "small_layer": "Show me the smaller steps",
+    "steps_heading": "The whole solution",
+    "speed_label": "Speed",
+    "slow": "Slow",
+    "normal": "Normal",
+    "theme_label": "Colours",
+    "theme_device": "Match device",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "graph_heading": "What the answer means",
+    "graph_intro": "Drag the point along the curve, or press the left and right arrow keys. The tilt of the line that touches the curve is the height of the lower point.",
+    "graph_label": "Graph of the function, with a point to move",
+    "lower_label": "Graph of the derivative",
+    "function_name": "f(x)",
+    "derivative_name": "f′(x)",
+    "zoom_in": "Zoom in",
+    "zoom_out": "Zoom out",
+    "pan_left": "Move left",
+    "pan_right": "Move right",
+    "pan_up": "Move up",
+    "pan_down": "Move down",
+    "reset": "Reset view",
+    "view_label": "Change the view",
+    "point_left": "Point left",
+    "point_right": "Point right",
+    "point_words": "At x = {x}, the function is {value} and the slope is {slope}.",
+    "point_no_slope": "At x = {x}, the function is {value}. The curve has no slope here, so there is no tangent line.",
+    "point_no_formula": "At x = {x}, the function is {value}. The derivative’s formula has no value at this x, so no tangent line is drawn.",
+    "point_value": "At x = {x}, the function is {value}.",
+    "point_no_value": "At x = {x}, the function has no value, so there is no point on the curve.",
+    "notes_heading": "Supplement: the derivative rules",
+    "notes_intro": "These are the rules the steps use. In the formulas, f and g are functions of x, c and n are constants, and ′ means “the derivative of”.",
+    "note_why": "Why it works:",
+    "note_mistake": "Common mistake:",
+    "note_example": "Example",
+    "note_examples": "Examples",
+    "videos_heading": "Three worked examples",
+    "videos_intro": "Each video plays the same steps as the solver.",
+    "video_summary": "The derivative of {function}, worked out one step at a time.",
+    "player_play": "Play",
+    "player_pause": "Pause",
+    "player_back": "Back",
+    "player_back_name": "Previous step",
+    "player_next": "Next",
+    "player_next_name": "Next step",
+    "player_restart": "Restart",
+    "player_count": "Step {n} of {of}",
+    "player_every_step": "Every step as text",
+    "player_failed": "This video could not load."
+  },
+  "captions": {
+    "start": {
+      "say": "Find the derivative of {of}.",
+      "why": "The derivative is a new function. At each x, it gives the slope of this curve, which is how steep the curve is there."
+    },
+    "rewrite": {
+      "say": "Write it as a power: {before} = {after}.",
+      "why": "A square root is the same as the exponent 1/2. Dividing by something is the same as the exponent −1 on it. Written as a power, it fits the power rule."
+    },
+    "rewrite_plain": {
+      "say": "Shorten the power: {before} = {after}.",
+      "why": "The exponent 1 changes nothing, and the exponent 0 gives 1."
+    },
+    "spot_constant": {
+      "say": "{of} is a constant: there is no x in it.",
+      "why": "When x changes, a constant stays the same. Its graph is a flat line."
+    },
+    "spot_line": {
+      "say": "This is a straight line: {of}.",
+      "why": "Each time x goes up by 1, the function changes by the same amount."
+    },
+    "spot_term": {
+      "say": "The number {number} multiplies {rest}.",
+      "why": "The number is a constant. It stretches the curve by the same amount at each x, so it can stay in front while we work on {rest}."
+    },
+    "spot_multiple": {
+      "say": "The constant {number} multiplies {rest}.",
+      "why": "A constant stretches the curve by the same amount at each x. It can stay in front while we work on {rest}."
+    },
+    "spot_divided": {
+      "say": "A function is divided by the constant {number}.",
+      "why": "Dividing by a constant shrinks the curve by the same amount at each x. It can stay where it is while we work on the top."
+    },
+    "spot_sum": {
+      "say": "This is a sum with {count} parts.",
+      "why": "Parts joined by + or − can be handled one at a time, because their changes add up."
+    },
+    "spot_quotient": {
+      "say": "One function is divided by another: {top} over {bottom}.",
+      "why": "This is a quotient. The top and the bottom both change when x changes, and the quotient rule handles both."
+    },
+    "spot_product": {
+      "say": "Two functions are multiplied: {first} and {second}.",
+      "why": "This is a product. Both factors change when x changes, and the product rule handles both."
+    },
+    "spot_power": {
+      "say": "This is a power of x. The exponent is {power}.",
+      "why": "x is raised to a constant exponent. That is the pattern the power rule needs."
+    },
+    "spot_chain": {
+      "say": "One function is inside another. The outside is “{outside}” and the inside is {inside}.",
+      "why": "x goes through the inside first. Then the outside works on the result. The chain rule handles one function inside another."
+    },
+    "spot_known": {
+      "say": "This is {of}, one of the functions with a known derivative.",
+      "why": "Its derivative has been worked out once and is always the same, so we can use it here."
+    },
+    "rule_constant": {
+      "say": "The derivative of {of} is 0, because a constant does not change.",
+      "why": "The derivative says how fast something changes. A constant stays the same for each x, so its slope is 0."
+    },
+    "rule_line": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "The graph of x goes up 1 for each 1 it goes right, so its slope is 1 at each point."
+    },
+    "rule_term": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "The number in front stays. The power rule does the rest: the exponent comes down to the front, and the new exponent is 1 less."
+    },
+    "rule_term_line": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "The graph of {of} is a straight line. For each 1 it goes right, it changes by {result}, so its slope is {result}."
+    },
+    "rule_linear": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "The graph of {of} is a straight line. For each 1 it goes right, it changes by {result}, so its slope is {result}."
+    },
+    "rule_multiple": {
+      "say": "Keep {number} in front, and find the derivative of {rest}.",
+      "why": "Multiplying a function by a constant multiplies each of its slopes by the same number."
+    },
+    "rule_divided": {
+      "say": "Keep dividing by {number}, and find the derivative of the top.",
+      "why": "Dividing a function by a constant divides each of its slopes by the same number."
+    },
+    "rule_sum": {
+      "say": "Find the derivative of each part, and keep the + and − signs.",
+      "why": "If one part goes up by 2 while another goes up by 3, their sum goes up by 5. Slopes add in the same way."
+    },
+    "rule_quotient": {
+      "say": "Use the quotient rule: the top’s derivative times the bottom, minus the top times the bottom’s derivative, over the bottom squared.",
+      "why": "When the top grows, the quotient grows, so that part is added. When the bottom grows, the quotient shrinks, so that part is subtracted. Dividing by the bottom squared puts both parts over the same bottom."
+    },
+    "rule_product": {
+      "say": "Use the product rule: change one factor at a time and add the results.",
+      "why": "Think of a rectangle with sides {first} and {second}. When both sides grow a little, the area gains a strip along each side. Each strip is one side’s change times the other side."
+    },
+    "rule_power": {
+      "say": "Use the power rule: the derivative of {of} is {result}.",
+      "why": "The exponent comes down to the front, and the new exponent is 1 less. For x^2, think of a square with side x. When x grows a little, the square gains a strip of length x along two sides, which is 2x."
+    },
+    "rule_chain": {
+      "say": "Outside first: the derivative of {outside} is {outside_result}.",
+      "why": "Treat the inside, {inside}, as one block. The mark ′ after the parentheses means its derivative is still to do."
+    },
+    "rule_known_sin": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "At each x, the slope of the sin curve is the height of the cos curve. At x = 0, sin climbs with slope 1, and cos(0) is 1."
+    },
+    "rule_known_cos": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "At x = 0 the cos curve is at its top, where the slope is 0. Then it goes down while sin goes up, so its slope is −sin(x)."
+    },
+    "rule_known_tan": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "tan(x) is sin(x)/cos(x). The quotient rule and the fact sin(x)^2 + cos(x)^2 = 1 give 1/cos(x)^2."
+    },
+    "rule_known_ln": {
+      "say": "The derivative of {of} is {result}.",
+      "why": "ln(x) is the power of e that gives x. Its curve gets flatter as x grows: the slope is 1/2 at x = 2 and 1/10 at x = 10."
+    },
+    "rule_known_exp": {
+      "say": "The derivative of {of} is {result}, the same function.",
+      "why": "The number e is chosen so that this works: at each x, the slope of e^x is the same as its height."
+    },
+    "then_inside": {
+      "say": "Then the inside: the derivative of {of} is {result}.",
+      "why": ""
+    },
+    "algebra_shared": {
+      "say": "Take out the factor that each part shares: {before} = {after}.",
+      "many": "Take out the factor that each part shares.",
+      "why": "3 · 5 + 4 · 5 is seven 5s, or (3 + 4) · 5. A shared factor can be written once, outside the parentheses."
+    },
+    "algebra_cancel": {
+      "say": "Cancel what the top and the bottom share: {before} = {after}.",
+      "many": "Cancel what the top and the bottom share.",
+      "why": "Something divided by itself is 1. A factor that is on the top and on the bottom can leave both."
+    },
+    "algebra_multiply_out": {
+      "say": "Multiply out the top.",
+      "many": "Multiply out the top.",
+      "why": "Each part in one pair of parentheses multiplies each part in the other. With the parentheses gone, parts that match can be combined."
+    },
+    "algebra_tidy": {
+      "say": "Tidy up the zeros, ones and minus signs: {before} = {after}.",
+      "many": "Tidy up the zeros, ones and minus signs.",
+      "why": "Adding 0 or multiplying by 1 changes nothing. Two minus signs multiplied together make a plus."
+    },
+    "algebra_multiply": {
+      "say": "Multiply them: {before} = {after}.",
+      "many": "Multiply the numbers in each part.",
+      "why": "Factors can be multiplied in any order. So the numbers can be brought together and written first."
+    },
+    "algebra_powers": {
+      "say": "Combine the powers: {before} = {after}.",
+      "many": "Combine the powers.",
+      "why": "x^2 · x^3 is x · x times x · x · x, which is five x’s, or x^5. When the base is the same, the exponents add."
+    },
+    "algebra_trig": {
+      "say": "Use the fact that {before} = {after}.",
+      "many": "Use the fact that sin(x)^2 + cos(x)^2 = 1.",
+      "why": "sin and cos are the two short sides of a right triangle whose long side is 1. By the theorem of Pythagoras, their squares add up to 1 squared, which is 1."
+    },
+    "algebra_as_root": {
+      "say": "Write the power another way: {before} = {after}.",
+      "many": "Write the powers another way.",
+      "why": "A minus sign in an exponent means 1 divided by that power. The exponent 1/2 means a square root."
+    },
+    "algebra_one_fraction": {
+      "say": "Write it as one fraction: {before} = {after}.",
+      "many": "Write it as one fraction.",
+      "why": "To multiply fractions, multiply the tops together and multiply the bottoms together. Something with no bottom goes with the tops."
+    },
+    "algebra_like_terms": {
+      "say": "Combine like terms: {before} = {after}.",
+      "many": "Combine like terms.",
+      "why": "3x + 2x is three x’s and two more x’s, which makes 5x. Parts can be combined when they differ by their number alone."
+    },
+    "terms_cancel": {
+      "say": "{first} and {second} cancel, which leaves {after}.",
+      "many": "Parts that are opposites cancel.",
+      "why": "Adding something and then taking the same thing away leaves nothing."
+    },
+    "why_multiply": {
+      "say": "Why multiply? The inside, {inside}, changes {rate} times as fast as x, so the whole function changes {rate} times as fast too.",
+      "why": "Think of two gears. If the first gear turns the second one 3 times as fast, each push on the first moves the second 3 times as far. The rates multiply."
+    },
+    "check_exact": {
+      "say": "At x = {x} the answer gives {slope}, and the curve’s measured slope is about {measured}. This supports the answer but does not prove it.",
+      "why": "The slope is measured on the curve itself, between two points very close together. None of the rules above are used, so a mistake in them would show here."
+    },
+    "check_about": {
+      "say": "At x = {x} the answer gives about {slope}, and the curve’s measured slope is about {measured}. This supports the answer but does not prove it.",
+      "why": "The slope is measured on the curve itself, between two points very close together. None of the rules above are used, so a mistake in them would show here."
+    }
+  },
+  "outside": {
+    "outside_squared": ["something squared", "2 times that something"],
+    "outside_cubed": ["something cubed", "3 times that something squared"],
+    "outside_power": ["something to the power {power}", "{power} times that something to the power {less}"],
+    "outside_exp": ["e to the power of something", "e to the power of that same something"],
+    "outside_sin": ["sin of something", "cos of that something"],
+    "outside_cos": ["cos of something", "−sin of that something"],
+    "outside_tan": ["tan of something", "1 divided by the square of cos of that something"],
+    "outside_ln": ["ln of something", "1 divided by that something"]
+  },
+  "small": {
+    "rewrite": "Write it as a power",
+    "power_down": "Bring the exponent down to the front, and take 1 from it",
+    "exponent_less": "Work out the new exponent",
+    "constant_stays": "The number in front stays",
+    "line": "The derivative of x is 1",
+    "times_one": "Multiplying by 1 changes nothing",
+    "each_part": "Take one part at a time",
+    "each_known": "Find each part’s derivative",
+    "add_up": "Add them up",
+    "shared": "Take out what is shared",
+    "cancel": "Cancel top and bottom",
+    "multiply_out": "Multiply out the parentheses",
+    "tidy": "Tidy up",
+    "multiply": "Multiply the numbers",
+    "powers": "Combine the powers",
+    "trig": "Squares of sin and cos add up to 1",
+    "as_root": "Write the power another way",
+    "one_fraction": "Write one fraction",
+    "like_terms": "Combine like terms"
+  },
+  "messages": {
+    "empty": "Type a function of x first, such as {example}.",
+    "unexpected": "This can’t be read. Look at the marked place: something is missing before it, or it does not belong there.",
+    "unfinished": "This can’t be read yet. Something is missing at the end.",
+    "needs_brackets": "This can’t be read. Put parentheses after {name}, like this: {name}(x).",
+    "never_closed": "This can’t be read. The marked parenthesis is never closed.",
+    "never_opened": "This can’t be read. The marked parenthesis closes one that was never opened.",
+    "equals": "Type the function alone, with no equals sign. For y = x^2, type x^2.",
+    "not_yet": "The tool doesn’t support {part} yet. It works with x, whole numbers, powers with a constant exponent, sqrt, sin, cos, tan, ln and e^(...).",
+    "decimal": "The tool doesn’t support decimals yet. Type a fraction instead, such as (1/2)x for 0.5x.",
+    "two_readings": "This can mean two things. Type {first} or {second}.",
+    "too_many_characters": "This is too long to show clearly. Use {limit} characters or fewer.",
+    "number_too_large": "The marked number is too large. Use whole numbers up to {limit}.",
+    "power_out_of_range": "The marked exponent is out of range. Use exponents from −{limit} to {limit}, with a bottom number up to {root}.",
+    "no_value": "The marked part has no value, for example because it divides by zero. So the function has no derivative.",
+    "no_place": "No x was found where this function has both a value and a slope, so there is no derivative to show.",
+    "too_long": "The steps for this function grow too long to show clearly. Try a shorter one.",
+    "disagrees": "The tool’s answer did not match the slope of the curve, so it is not shown. Please try another function."
+  },
+  "notes": [
+    {
+      "rule": "chain",
+      "name": "Chain rule",
+      "formula": "(f(g(x)))′ = f′(g(x)) · g′(x)",
+      "says": "Use it when one function is inside another, as in sin(x^2). Take the derivative of the outside and leave the inside as it is. Then multiply by the derivative of the inside.",
+      "why": "x changes the inside, and the inside changes the outside. Say the inside changes 3 times as fast as x, and the outside changes 2 times as fast as the inside. Then the whole function changes 2 · 3 = 6 times as fast as x. The rates multiply.",
+      "mistake": "Stopping after the outside. For sin(x^2), cos(x^2) is half of the work: it still has to be multiplied by the inside’s derivative, 2x.",
+      "examples": [
+        "sin(x^2)",
+        "(2x + 5)^3"
+      ]
+    },
+    {
+      "rule": "constant",
+      "name": "Constant rule",
+      "formula": "(c)′ = 0",
+      "says": "The derivative of a number with no x in it is 0.",
+      "why": "The derivative says how fast something changes. A constant stays the same at each x, so its graph is a flat line with slope 0.",
+      "examples": [
+        "7"
+      ]
+    },
+    {
+      "rule": "power",
+      "name": "Power rule",
+      "formula": "(x^n)′ = n · x^(n − 1)",
+      "says": "Use it when x is raised to a constant exponent, as in x^3. Bring the exponent down to the front, and make the new exponent 1 less. It also works for roots, because sqrt(x) is x^(1/2).",
+      "why": "For x^2, think of a square with side x. When x grows a little, the square gains a strip of length x along two sides, which is 2x. For x^3, a cube gains a thin layer on three faces. Each face has area x^2, which makes 3x^2.",
+      "mistake": "Using it on e^x. There the x is in the exponent and the base is a constant, so the power rule does not fit.",
+      "examples": [
+        "x^3",
+        "sqrt(x)"
+      ]
+    },
+    {
+      "rule": "multiple",
+      "name": "Constant multiple rule",
+      "formula": "(c · f)′ = c · f′",
+      "says": "Use it when a constant multiplies a function. Keep the constant in front, and find the derivative of the rest.",
+      "why": "Multiplying a function by 4 makes each height of its curve 4 times as large. The curve then rises and falls 4 times as much, so each slope is 4 times as large too.",
+      "examples": [
+        "4 sin(x)"
+      ]
+    },
+    {
+      "rule": "sum",
+      "name": "Sum rule",
+      "formula": "(f + g)′ = f′ + g′",
+      "says": "Use it when parts are joined by + or −. Find the derivative of each part on its own, and keep the signs between them.",
+      "why": "If one part goes up by 2 while another goes up by 3, their sum goes up by 5. Slopes add in the same way.",
+      "examples": [
+        "x^2 - 3x"
+      ]
+    },
+    {
+      "rule": "product",
+      "name": "Product rule",
+      "formula": "(f · g)′ = f′ · g + f · g′",
+      "says": "Use it when two functions of x are multiplied. Take the first’s derivative times the second. Then add the first times the second’s derivative.",
+      "why": "Think of a rectangle with sides f and g, so its area is f · g. When both sides grow a little, the area gains a strip along each side. Each strip is one side’s change times the other side.",
+      "mistake": "Multiplying the two derivatives. For x · x that would give 1 · 1 = 1, but x · x is x^2, and its derivative is 2x.",
+      "examples": [
+        "x^2 sin(x)"
+      ]
+    },
+    {
+      "rule": "quotient",
+      "name": "Quotient rule",
+      "formula": "(f/g)′ = (f′ · g − f · g′)/g^2",
+      "says": "Use it when one function of x is divided by another. Take the top’s derivative times the bottom, minus the top times the bottom’s derivative. Then divide by the bottom squared.",
+      "why": "When the top grows, the quotient grows, so that part is added. When the bottom grows, the quotient shrinks, so that part is subtracted.",
+      "mistake": "Swapping the two parts on the top. The part with the top’s derivative comes first. The other order gives the wrong sign.",
+      "examples": [
+        "x/(x + 1)"
+      ]
+    },
+    {
+      "rule": "known",
+      "name": "Known derivatives",
+      "says": "These functions have derivatives that were worked out once and can be used as they are. When something other than x is inside one of them, use the chain rule as well.",
+      "examples": [
+        "sin(x)",
+        "cos(x)",
+        "tan(x)",
+        "ln(x)",
+        "e^x"
+      ]
+    }
+  ]
+}

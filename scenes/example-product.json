@@ -1,0 +1,1138 @@
+{
+  "code": "animations/solution.py",
+  "height": 190,
+  "id": "example-product",
+  "shapes": [
+    [
+      "open",
+      "M.3 -.47C-.4 -.25 -.4 .25 .3 .47"
+    ],
+    [
+      "close",
+      "M-.3 -.47C.4 -.25 .4 .25 -.3 .47"
+    ],
+    [
+      "hook",
+      "M-.45 .08L-.25 0L.02 .47L.5 -.5"
+    ]
+  ],
+  "sizes": [
+    24,
+    17,
+    13
+  ],
+  "source": "Written by crates/export from the core's own frames. Do not edit.",
+  "steps": [
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 242,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 293,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 207,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s4",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 230,
+          "y": 102
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "sin",
+          "tone": "plain",
+          "w": 72,
+          "x": 286,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 331,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 350,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 368,
+          "y": 128
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Find the derivative of x^2 sin(x)."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 242,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 293,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "op",
+          "w": 24,
+          "x": 207,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s4",
+          "kind": "small",
+          "text": "2",
+          "tone": "op",
+          "w": 17,
+          "x": 230,
+          "y": 102
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "late": true,
+          "text": "sin",
+          "tone": "op",
+          "w": 72,
+          "x": 286,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "late": true,
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 331,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "late": true,
+          "text": "x",
+          "tone": "op",
+          "w": 24,
+          "x": 350,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "late": true,
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 368,
+          "y": 128
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Two functions are multiplied: x^2 and sin(x)."
+    },
+    {
+      "enter": {
+        "s10": [
+          32,
+          118
+        ],
+        "s11": [
+          89,
+          118
+        ],
+        "s12": [
+          108,
+          98
+        ],
+        "s13": [
+          279,
+          118
+        ],
+        "s14": [
+          207,
+          128
+        ],
+        "s15": [
+          230,
+          102
+        ],
+        "s16": [
+          357,
+          118
+        ],
+        "s17": [
+          375,
+          118
+        ],
+        "s18": [
+          312,
+          128
+        ],
+        "s19": [
+          312,
+          128
+        ],
+        "s20": [
+          350,
+          128
+        ],
+        "s21": [
+          312,
+          128
+        ],
+        "s22": [
+          513,
+          118
+        ],
+        "s23": [
+          532,
+          118
+        ],
+        "s9": [
+          251,
+          29
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 234,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 251,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 302,
+          "y": 29
+        },
+        {
+          "h": 84,
+          "id": "s10",
+          "kind": "open",
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 32,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 51,
+          "y": 118
+        },
+        {
+          "h": 32,
+          "id": "s4",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 74,
+          "y": 92
+        },
+        {
+          "h": 84,
+          "id": "s11",
+          "kind": "close",
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 89,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s12",
+          "kind": "text",
+          "text": "′",
+          "tone": "op",
+          "w": 24,
+          "x": 108,
+          "y": 98
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "sin",
+          "tone": "plain",
+          "w": 72,
+          "x": 167,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 212,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 231,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 249,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 279,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 314,
+          "y": 118
+        },
+        {
+          "h": 32,
+          "id": "s15",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 337,
+          "y": 92
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "text",
+          "text": "·",
+          "tone": "op",
+          "w": 13,
+          "x": 357,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "open",
+          "text": "(",
+          "tone": "op",
+          "w": 13,
+          "x": 375,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "sin",
+          "tone": "plain",
+          "w": 72,
+          "x": 418,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 463,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 482,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 500,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s22",
+          "kind": "close",
+          "text": ")",
+          "tone": "op",
+          "w": 13,
+          "x": 513,
+          "y": 118
+        },
+        {
+          "h": 44,
+          "id": "s23",
+          "kind": "text",
+          "text": "′",
+          "tone": "op",
+          "w": 24,
+          "x": 532,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "Use the product rule: change one factor at a time and add the results."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 234,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 251,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 302,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "2",
+          "tone": "value",
+          "w": 24,
+          "x": 60,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 87,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "sin",
+          "tone": "plain",
+          "w": 72,
+          "x": 146,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 191,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 210,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 228,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "+",
+          "tone": "plain",
+          "w": 24,
+          "x": 258,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 293,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s15",
+          "kind": "small",
+          "text": "2",
+          "tone": "plain",
+          "w": 17,
+          "x": 316,
+          "y": 102
+        },
+        {
+          "h": 44,
+          "id": "s16",
+          "kind": "text",
+          "text": "·",
+          "tone": "plain",
+          "w": 13,
+          "x": 336,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s17",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 354,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s18",
+          "kind": "text",
+          "text": "sin",
+          "tone": "plain",
+          "w": 72,
+          "x": 397,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "open",
+          "text": "(",
+          "tone": "plain",
+          "w": 13,
+          "x": 442,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "text",
+          "text": "x",
+          "tone": "plain",
+          "w": 24,
+          "x": 461,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 479,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s22",
+          "kind": "close",
+          "text": ")",
+          "tone": "plain",
+          "w": 13,
+          "x": 492,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s23",
+          "kind": "text",
+          "text": "′",
+          "tone": "plain",
+          "w": 24,
+          "x": 511,
+          "y": 128
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s10",
+          "x": 32,
+          "y": 118
+        },
+        {
+          "how": "fade",
+          "id": "s11",
+          "x": 89,
+          "y": 118
+        },
+        {
+          "how": "fade",
+          "id": "s12",
+          "x": 108,
+          "y": 98
+        }
+      ],
+      "move_ms": 1000,
+      "t": "Use the power rule: the derivative of x^2 is 2x."
+    },
+    {
+      "enter": {
+        "box": [
+          285,
+          118
+        ],
+        "s24": [
+          423,
+          128
+        ]
+      },
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 234,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 251,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 302,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "2",
+          "tone": "answer",
+          "w": 24,
+          "x": 91,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 118,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "sin",
+          "tone": "answer",
+          "w": 72,
+          "x": 177,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 222,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 241,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 259,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 289,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 324,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s15",
+          "kind": "small",
+          "text": "2",
+          "tone": "answer",
+          "w": 17,
+          "x": 347,
+          "y": 102
+        },
+        {
+          "h": 44,
+          "id": "s24",
+          "kind": "text",
+          "text": "cos",
+          "tone": "answer",
+          "w": 72,
+          "x": 403,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 448,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 467,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 485,
+          "y": 128
+        },
+        {
+          "h": 88,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 436,
+          "x": 285,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [
+        {
+          "how": "fade",
+          "id": "s16",
+          "x": 336,
+          "y": 128
+        },
+        {
+          "how": "fade",
+          "id": "s17",
+          "x": 354,
+          "y": 128
+        },
+        {
+          "how": "merge",
+          "id": "s18",
+          "x": 429,
+          "y": 128
+        },
+        {
+          "how": "fade",
+          "id": "s22",
+          "x": 492,
+          "y": 128
+        },
+        {
+          "how": "fade",
+          "id": "s23",
+          "x": 511,
+          "y": 128
+        }
+      ],
+      "move_ms": 1000,
+      "t": "The derivative of sin(x) is cos(x)."
+    },
+    {
+      "enter": {},
+      "glyphs": [
+        {
+          "h": 32,
+          "id": "s1",
+          "kind": "small",
+          "text": "f",
+          "tone": "plain",
+          "w": 17,
+          "x": 234,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s9",
+          "kind": "small",
+          "text": "′",
+          "tone": "plain",
+          "w": 17,
+          "x": 251,
+          "y": 29
+        },
+        {
+          "h": 32,
+          "id": "s2",
+          "kind": "small",
+          "text": "(x) =",
+          "tone": "plain",
+          "w": 85,
+          "x": 302,
+          "y": 29
+        },
+        {
+          "h": 44,
+          "id": "s4",
+          "kind": "text",
+          "text": "2",
+          "tone": "answer",
+          "w": 24,
+          "x": 91,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s3",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 118,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s5",
+          "kind": "text",
+          "text": "sin",
+          "tone": "answer",
+          "w": 72,
+          "x": 177,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s6",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 222,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s7",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 241,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s8",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 259,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s13",
+          "kind": "text",
+          "text": "+",
+          "tone": "answer",
+          "w": 24,
+          "x": 289,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s14",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 324,
+          "y": 128
+        },
+        {
+          "h": 32,
+          "id": "s15",
+          "kind": "small",
+          "text": "2",
+          "tone": "answer",
+          "w": 17,
+          "x": 347,
+          "y": 102
+        },
+        {
+          "h": 44,
+          "id": "s24",
+          "kind": "text",
+          "text": "cos",
+          "tone": "answer",
+          "w": 72,
+          "x": 403,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s19",
+          "kind": "open",
+          "text": "(",
+          "tone": "answer",
+          "w": 13,
+          "x": 448,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s20",
+          "kind": "text",
+          "text": "x",
+          "tone": "answer",
+          "w": 24,
+          "x": 467,
+          "y": 128
+        },
+        {
+          "h": 44,
+          "id": "s21",
+          "kind": "close",
+          "text": ")",
+          "tone": "answer",
+          "w": 13,
+          "x": 485,
+          "y": 128
+        },
+        {
+          "h": 88,
+          "id": "box",
+          "kind": "box",
+          "text": "",
+          "tone": "answer",
+          "w": 436,
+          "x": 285,
+          "y": 118
+        }
+      ],
+      "hold_ms": 2200,
+      "leave": [],
+      "move_ms": 1000,
+      "t": "At x = 1 the answer gives about 2.223, and the curve’s measured slope is about 2.223. This supports the answer but does not prove it."
+    }
+  ],
+  "summary": "The derivative of x^2 sin(x), worked out one step at a time.",
+  "title": "x^2 sin(x)",
+  "width": 570
+}
